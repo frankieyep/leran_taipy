@@ -1,0 +1,10 @@
+[project]
+name = "learn-taipy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=11.3.0",
+    "taipy>=4.1.0",
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "adapter": "Debugpy",
+    "label": "run '/home/yzh/projects/learn_taipy/main.py'",
+    "request": "launch",
+    "python": "/home/yzh/projects/learn_taipy/.venv/bin/python",
+    "args": [],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "program": "\"$ZED_FILE\""
+  }
+]
