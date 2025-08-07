@@ -3,8 +3,10 @@ name = "learn-taipy"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "pillow>=11.3.0",
     "taipy>=4.1.0",
 ]
+[[tool.uv.index]]
+url = "http://mirrors.aliyun.com/pypi/simple"
